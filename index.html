@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clasificaciones Fútbol</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>⚽ Clasificaciones en Vivo</h1>
+    <nav id="league-menu"></nav>
+  </header>
+
+  <main>
+    <div id="league-title"></div>
+    <div id="legend"></div>
+    <div id="table-container">
+      <p class="loading">Selecciona una liga para ver la clasificación</p>
+    </div>
+  </main>
+
+  <!-- Modal análisis de equipo -->
+  <div id="modal-overlay" class="hidden">
+    <div id="modal">
+      <button id="modal-close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
